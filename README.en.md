@@ -1,6 +1,6 @@
 <img src="docs/ng-dga-logo.svg" alt="ng-dga" width="220" />
 
-[العربية](README.md) | **English**
+**English** | [العربية](README.md)
 
 # ng-dga
 
@@ -62,8 +62,8 @@ For an English page, set `locale="en"` on the components that have `locale`, and
 
 | File | Content |
 | --- | --- |
-| [`docs/`](docs) | The built documentation site. Its files are generated, so do not edit them here |
-| `assets/` | Images of this page |
+| [`docs`](docs) | The built documentation site. Its files are generated, so do not edit them here |
+| [`assets`](assets) | Images of this page |
 | [`LICENSE`](LICENSE) | License of the library |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Third-party notices (Arabic) |
 
