@@ -50,6 +50,13 @@ export class App {
 
 For an English page, set `locale="en"` on the components that have `locale`, and `dir="ltr"` on those that have `dir`. The full steps are in the [get started guide](https://ksaa-nlp.github.io/ng-dga/?path=/docs/ng-dga-get-started--docs) (Arabic).
 
+## Ready prompts for AI agents
+
+- **An existing project:** a prompt that checks how well it fits the library without changing it, then writes a report and a plan.
+- **A new project:** enter its name, description and pages, and copy a prompt that builds it with Angular and the library.
+
+**[Open the prompts page](https://ksaa-nlp.github.io/ng-dga/?path=/docs/ng-dga-prompts--docs)** (Arabic)
+
 ## Components
 
 | Group | Components |
