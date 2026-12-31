@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+  <!-- Neutral Chip with dismiss icon -->
+  <rect x="40" y="64" width="105" height="32" rx="16" fill="#F3F4F6" stroke="#D2D6DB" stroke-width="1.5"/>
+  <text x="82" y="85" text-anchor="middle" font-family="'IBM Plex Sans Arabic', sans-serif" font-size="13" font-weight="500" fill="#161616">اختيار</text>
+  <path d="M125 76L133 84M133 76L125 84" stroke="#6C737F" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Primary Selected Chip -->
+  <rect x="160" y="64" width="120" height="32" rx="16" fill="#1B8354"/>
+  <path d="M182 80L186 84L194 76" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="232" y="85" text-anchor="middle" font-family="'IBM Plex Sans Arabic', sans-serif" font-size="13" font-weight="500" fill="#FFFFFF">محدد</text>
+</svg>

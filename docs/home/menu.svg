@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+  <!-- Trigger Button -->
+  <rect x="180" y="24" width="84" height="28" rx="4" fill="#ffffff" stroke="#d2d6db" stroke-width="1.5"/>
+  <rect x="214" y="35" width="36" height="6" rx="3" fill="#1f2a37"/>
+  <path d="M196 36l4 4 4-4" fill="none" stroke="#6c737f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dropdown Panel -->
+  <rect x="156" y="58" width="108" height="76" rx="6" fill="#ffffff" stroke="#d2d6db" stroke-width="1.5" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.06))"/>
+  <!-- Item 1 (hovered/active) -->
+  <rect x="160" y="62" width="100" height="22" rx="4" fill="#f3f4f6"/>
+  <circle cx="170" cy="73" r="3" fill="#1b8354"/>
+  <rect x="180" y="70" width="48" height="6" rx="3" fill="#1b8354"/>
+  <!-- Item 2 -->
+  <circle cx="170" cy="95" r="3" fill="#9da4ae"/>
+  <rect x="180" y="92" width="56" height="6" rx="3" fill="#384250"/>
+  <!-- Divider -->
+  <path d="M162 108h96" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <!-- Item 3 (danger) -->
+  <circle cx="170" cy="121" r="3" fill="#b42318"/>
+  <rect x="180" y="118" width="40" height="6" rx="3" fill="#b42318"/>
+</svg>

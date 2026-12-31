@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+  <circle cx="115" cy="80" r="28" fill="#F3F4F6" stroke="#D2D6DB" stroke-width="2"/>
+  <text x="115" y="86" text-anchor="middle" font-family="'IBM Plex Sans Arabic', sans-serif" font-size="16" font-weight="700" fill="#161616">أم</text>
+  <circle cx="160" cy="80" r="28" fill="#D1FADF" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M160 80C163.3 80 166 77.3 166 74C166 70.7 163.3 68 160 68C156.7 68 154 70.7 154 74C154 77.3 156.7 80 160 80ZM160 83C156 83 148 85 148 89V92H172V89C172 85 164 83 160 83Z" fill="#1B8354"/>
+  <rect x="187" y="52" width="56" height="56" rx="8" fill="#F3F4F6" stroke="#D2D6DB" stroke-width="2"/>
+  <text x="215" y="86" text-anchor="middle" font-family="'IBM Plex Sans Arabic', sans-serif" font-size="16" font-weight="700" fill="#161616">سخ</text>
+</svg>
