@@ -1,15 +1,80 @@
-# @ksaa-nlp/ng-dga
+<div dir="rtl" lang="ar">
 
-مكتبة مكوّنات Angular لمجمع الملك سلمان العالمي للغة العربية، وفق كود المنصات.
+<img src="docs/ng-dga-logo.svg" alt="ng-dga" width="220" />
 
-- [التوثيق وتصفح المكوّنات](https://ksaa-nlp.github.io/ng-dga/)
-- [الحزمة على npm](https://www.npmjs.com/package/@ksaa-nlp/ng-dga)
-- [دليل المستخدم (PDF)](https://ksaa-nlp.github.io/ng-dga/user-guide.pdf)
+**العربية** | [English](README.en.md)
+
+# مكتبة ng-dga
+
+مكوّنات Angular جاهزة لبناء المواقع الحكومية وفق كود المنصات. أعدها مجمع الملك سلمان العالمي للغة العربية، والعربية والاتجاه من اليمين هما الأصل فيها.
+
+**[تصفّح التوثيق والمكوّنات](https://ksaa-nlp.github.io/ng-dga/)** · [الحزمة على npm](https://www.npmjs.com/package/@ksaa-nlp/ng-dga) · [دليل المستخدم PDF](https://ksaa-nlp.github.io/ng-dga/user-guide.pdf) · [التحديثات](https://ksaa-nlp.github.io/ng-dga/?path=/docs/ng-dga-updates--docs)
+
+[![الصفحة الرئيسية لموقع التوثيق](assets/home.png)](https://ksaa-nlp.github.io/ng-dga/)
+
+## المزايا
+
+- **وفق كود المنصات:** الألوان والمسافات والخطوط من متغيرات كود المنصات.
+- **العربية أولًا:** اتجاه من اليمين وخط عربي مرفق، مع دعم الإنجليزية.
+- **سهولة الوصول:** تعمل بلوحة المفاتيح وقارئ الشاشة، وتُفحص بأداة axe.
+- **الحاسوب والجوال:** تتكيف مع عرض الشاشة.
+- **جاهزة لوكلاء الذكاء الاصطناعي:** مع الحزمة تعليمات ومرجع لكل المكوّنات.
+
+## التثبيت
+
+تحتاج إلى تطبيق Angular 22، ولا تحتاج إلى Tailwind.
 
 ```bash
 npx ng add @ksaa-nlp/ng-dga
 ```
 
-يحوي هذا المستودع موقع التوثيق المبني فقط.
+يضيف الأمر ملف التنسيق والخط العربي، ويضبط لغة الصفحة واتجاهها.
 
-للاستفسار: applications@ksaa.gov.sa
+## أول مكوّن
+
+```ts
+import { Component } from '@angular/core';
+import { KsaaButtonComponent } from '@ksaa-nlp/ng-dga';
+
+@Component({
+  selector: 'app-root',
+  imports: [KsaaButtonComponent],
+  template: `<ksaa-button label="حفظ" (clicked)="save()" />`,
+})
+export class App {
+  protected save(): void {
+    console.log('حُفظت التغييرات');
+  }
+}
+```
+
+الخطوات الكاملة في [دليل البدء](https://ksaa-nlp.github.io/ng-dga/?path=/docs/ng-dga-get-started--docs).
+
+## المكوّنات
+
+| المجموعة | المكوّنات |
+| --- | --- |
+| **الأزرار والحقول** | [الزر](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-button--docs)، [حقل النص](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-textinput--docs)، [النص الطويل](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-textarea--docs)، [مربع الاختيار](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-checkbox--docs) |
+| **المحتوى والرسائل** | [البطاقة](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-card--docs)، [القائمة المطوية](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-accordion--docs)، [النافذة المنبثقة](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-modal--docs) |
+| **التنقل وهيكل الصفحة** | [الشريط العلوي](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-navbar--docs)، [التذييل](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-footer--docs)، [مسار التنقل](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-breadcrumb--docs)، [رأس الصفحة](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-page-header--docs)، [هيكل الصفحة](https://ksaa-nlp.github.io/ng-dga/?path=/docs/components-layout-shell--docs) |
+
+## محتوى هذا المستودع
+
+| الملف | ما فيه |
+| --- | --- |
+| [`docs/`](docs) | موقع التوثيق المبني. ملفاته مولّدة آليًا، فلا تُعدّل هنا |
+| `assets/` | صور هذه الصفحة |
+| [`LICENSE`](LICENSE) | رخصة المكتبة |
+| [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | حقوق الغير |
+
+لا يحوي المستودع كود تطوير المكتبة. لاستعمالها ثبّت الحزمة من npm.
+
+## الدعم
+
+لخطأ أو اقتراح، [افتح بلاغًا](https://github.com/ksaa-nlp/ng-dga/issues) أو راسلنا على applications@ksaa.gov.sa.
+
+## الرخصة
+
+المكتبة متاحة برخصة [MIT](LICENSE)، وخط IBM Plex Sans Arabic المرفق برخصة OFL-1.1. شعار المجمع ملك له ولا تشمله الرخصة.
+
+</div>
